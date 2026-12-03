@@ -1,0 +1,1609 @@
+{
+  "data_validation": "PASS",
+  "files": {
+    "train_FD001.txt": {
+      "valid_rows": 20631,
+      "finite": true,
+      "integer_key_or_label": true,
+      "missing_by_column": {
+        "unit": 0,
+        "cycle": 0,
+        "setting_1": 0,
+        "setting_2": 0,
+        "setting_3": 0,
+        "sensor_01": 0,
+        "sensor_02": 0,
+        "sensor_03": 0,
+        "sensor_04": 0,
+        "sensor_05": 0,
+        "sensor_06": 0,
+        "sensor_07": 0,
+        "sensor_08": 0,
+        "sensor_09": 0,
+        "sensor_10": 0,
+        "sensor_11": 0,
+        "sensor_12": 0,
+        "sensor_13": 0,
+        "sensor_14": 0,
+        "sensor_15": 0,
+        "sensor_16": 0,
+        "sensor_17": 0,
+        "sensor_18": 0,
+        "sensor_19": 0,
+        "sensor_20": 0,
+        "sensor_21": 0
+      },
+      "non_numeric_by_column": {
+        "unit": 0,
+        "cycle": 0,
+        "setting_1": 0,
+        "setting_2": 0,
+        "setting_3": 0,
+        "sensor_01": 0,
+        "sensor_02": 0,
+        "sensor_03": 0,
+        "sensor_04": 0,
+        "sensor_05": 0,
+        "sensor_06": 0,
+        "sensor_07": 0,
+        "sensor_08": 0,
+        "sensor_09": 0,
+        "sensor_10": 0,
+        "sensor_11": 0,
+        "sensor_12": 0,
+        "sensor_13": 0,
+        "sensor_14": 0,
+        "sensor_15": 0,
+        "sensor_16": 0,
+        "sensor_17": 0,
+        "sensor_18": 0,
+        "sensor_19": 0,
+        "sensor_20": 0,
+        "sensor_21": 0
+      },
+      "non_finite_by_column": {
+        "unit": 0,
+        "cycle": 0,
+        "setting_1": 0,
+        "setting_2": 0,
+        "setting_3": 0,
+        "sensor_01": 0,
+        "sensor_02": 0,
+        "sensor_03": 0,
+        "sensor_04": 0,
+        "sensor_05": 0,
+        "sensor_06": 0,
+        "sensor_07": 0,
+        "sensor_08": 0,
+        "sensor_09": 0,
+        "sensor_10": 0,
+        "sensor_11": 0,
+        "sensor_12": 0,
+        "sensor_13": 0,
+        "sensor_14": 0,
+        "sensor_15": 0,
+        "sensor_16": 0,
+        "sensor_17": 0,
+        "sensor_18": 0,
+        "sensor_19": 0,
+        "sensor_20": 0,
+        "sensor_21": 0
+      },
+      "duplicate_rows": 0,
+      "duplicate_keys": 0,
+      "order_anomalies": 0,
+      "units": {
+        "1": {
+          "rows": 192,
+          "cycle_min": 1,
+          "cycle_max": 192,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "2": {
+          "rows": 287,
+          "cycle_min": 1,
+          "cycle_max": 287,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "3": {
+          "rows": 179,
+          "cycle_min": 1,
+          "cycle_max": 179,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "4": {
+          "rows": 189,
+          "cycle_min": 1,
+          "cycle_max": 189,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "5": {
+          "rows": 269,
+          "cycle_min": 1,
+          "cycle_max": 269,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "6": {
+          "rows": 188,
+          "cycle_min": 1,
+          "cycle_max": 188,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "7": {
+          "rows": 259,
+          "cycle_min": 1,
+          "cycle_max": 259,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "8": {
+          "rows": 150,
+          "cycle_min": 1,
+          "cycle_max": 150,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "9": {
+          "rows": 201,
+          "cycle_min": 1,
+          "cycle_max": 201,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "10": {
+          "rows": 222,
+          "cycle_min": 1,
+          "cycle_max": 222,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "11": {
+          "rows": 240,
+          "cycle_min": 1,
+          "cycle_max": 240,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "12": {
+          "rows": 170,
+          "cycle_min": 1,
+          "cycle_max": 170,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "13": {
+          "rows": 163,
+          "cycle_min": 1,
+          "cycle_max": 163,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "14": {
+          "rows": 180,
+          "cycle_min": 1,
+          "cycle_max": 180,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "15": {
+          "rows": 207,
+          "cycle_min": 1,
+          "cycle_max": 207,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "16": {
+          "rows": 209,
+          "cycle_min": 1,
+          "cycle_max": 209,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "17": {
+          "rows": 276,
+          "cycle_min": 1,
+          "cycle_max": 276,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "18": {
+          "rows": 195,
+          "cycle_min": 1,
+          "cycle_max": 195,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "19": {
+          "rows": 158,
+          "cycle_min": 1,
+          "cycle_max": 158,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "20": {
+          "rows": 234,
+          "cycle_min": 1,
+          "cycle_max": 234,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "21": {
+          "rows": 195,
+          "cycle_min": 1,
+          "cycle_max": 195,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "22": {
+          "rows": 202,
+          "cycle_min": 1,
+          "cycle_max": 202,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "23": {
+          "rows": 168,
+          "cycle_min": 1,
+          "cycle_max": 168,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "24": {
+          "rows": 147,
+          "cycle_min": 1,
+          "cycle_max": 147,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "25": {
+          "rows": 230,
+          "cycle_min": 1,
+          "cycle_max": 230,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "26": {
+          "rows": 199,
+          "cycle_min": 1,
+          "cycle_max": 199,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "27": {
+          "rows": 156,
+          "cycle_min": 1,
+          "cycle_max": 156,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "28": {
+          "rows": 165,
+          "cycle_min": 1,
+          "cycle_max": 165,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "29": {
+          "rows": 163,
+          "cycle_min": 1,
+          "cycle_max": 163,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "30": {
+          "rows": 194,
+          "cycle_min": 1,
+          "cycle_max": 194,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "31": {
+          "rows": 234,
+          "cycle_min": 1,
+          "cycle_max": 234,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "32": {
+          "rows": 191,
+          "cycle_min": 1,
+          "cycle_max": 191,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "33": {
+          "rows": 200,
+          "cycle_min": 1,
+          "cycle_max": 200,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "34": {
+          "rows": 195,
+          "cycle_min": 1,
+          "cycle_max": 195,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "35": {
+          "rows": 181,
+          "cycle_min": 1,
+          "cycle_max": 181,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "36": {
+          "rows": 158,
+          "cycle_min": 1,
+          "cycle_max": 158,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "37": {
+          "rows": 170,
+          "cycle_min": 1,
+          "cycle_max": 170,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "38": {
+          "rows": 194,
+          "cycle_min": 1,
+          "cycle_max": 194,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "39": {
+          "rows": 128,
+          "cycle_min": 1,
+          "cycle_max": 128,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "40": {
+          "rows": 188,
+          "cycle_min": 1,
+          "cycle_max": 188,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "41": {
+          "rows": 216,
+          "cycle_min": 1,
+          "cycle_max": 216,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "42": {
+          "rows": 196,
+          "cycle_min": 1,
+          "cycle_max": 196,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "43": {
+          "rows": 207,
+          "cycle_min": 1,
+          "cycle_max": 207,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "44": {
+          "rows": 192,
+          "cycle_min": 1,
+          "cycle_max": 192,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "45": {
+          "rows": 158,
+          "cycle_min": 1,
+          "cycle_max": 158,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "46": {
+          "rows": 256,
+          "cycle_min": 1,
+          "cycle_max": 256,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "47": {
+          "rows": 214,
+          "cycle_min": 1,
+          "cycle_max": 214,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "48": {
+          "rows": 231,
+          "cycle_min": 1,
+          "cycle_max": 231,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "49": {
+          "rows": 215,
+          "cycle_min": 1,
+          "cycle_max": 215,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "50": {
+          "rows": 198,
+          "cycle_min": 1,
+          "cycle_max": 198,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "51": {
+          "rows": 213,
+          "cycle_min": 1,
+          "cycle_max": 213,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "52": {
+          "rows": 213,
+          "cycle_min": 1,
+          "cycle_max": 213,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "53": {
+          "rows": 195,
+          "cycle_min": 1,
+          "cycle_max": 195,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "54": {
+          "rows": 257,
+          "cycle_min": 1,
+          "cycle_max": 257,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "55": {
+          "rows": 193,
+          "cycle_min": 1,
+          "cycle_max": 193,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "56": {
+          "rows": 275,
+          "cycle_min": 1,
+          "cycle_max": 275,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "57": {
+          "rows": 137,
+          "cycle_min": 1,
+          "cycle_max": 137,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "58": {
+          "rows": 147,
+          "cycle_min": 1,
+          "cycle_max": 147,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "59": {
+          "rows": 231,
+          "cycle_min": 1,
+          "cycle_max": 231,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "60": {
+          "rows": 172,
+          "cycle_min": 1,
+          "cycle_max": 172,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "61": {
+          "rows": 185,
+          "cycle_min": 1,
+          "cycle_max": 185,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "62": {
+          "rows": 180,
+          "cycle_min": 1,
+          "cycle_max": 180,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "63": {
+          "rows": 174,
+          "cycle_min": 1,
+          "cycle_max": 174,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "64": {
+          "rows": 283,
+          "cycle_min": 1,
+          "cycle_max": 283,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "65": {
+          "rows": 153,
+          "cycle_min": 1,
+          "cycle_max": 153,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "66": {
+          "rows": 202,
+          "cycle_min": 1,
+          "cycle_max": 202,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "67": {
+          "rows": 313,
+          "cycle_min": 1,
+          "cycle_max": 313,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "68": {
+          "rows": 199,
+          "cycle_min": 1,
+          "cycle_max": 199,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "69": {
+          "rows": 362,
+          "cycle_min": 1,
+          "cycle_max": 362,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "70": {
+          "rows": 137,
+          "cycle_min": 1,
+          "cycle_max": 137,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "71": {
+          "rows": 208,
+          "cycle_min": 1,
+          "cycle_max": 208,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "72": {
+          "rows": 213,
+          "cycle_min": 1,
+          "cycle_max": 213,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "73": {
+          "rows": 213,
+          "cycle_min": 1,
+          "cycle_max": 213,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "74": {
+          "rows": 166,
+          "cycle_min": 1,
+          "cycle_max": 166,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "75": {
+          "rows": 229,
+          "cycle_min": 1,
+          "cycle_max": 229,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "76": {
+          "rows": 210,
+          "cycle_min": 1,
+          "cycle_max": 210,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "77": {
+          "rows": 154,
+          "cycle_min": 1,
+          "cycle_max": 154,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "78": {
+          "rows": 231,
+          "cycle_min": 1,
+          "cycle_max": 231,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "79": {
+          "rows": 199,
+          "cycle_min": 1,
+          "cycle_max": 199,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "80": {
+          "rows": 185,
+          "cycle_min": 1,
+          "cycle_max": 185,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "81": {
+          "rows": 240,
+          "cycle_min": 1,
+          "cycle_max": 240,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "82": {
+          "rows": 214,
+          "cycle_min": 1,
+          "cycle_max": 214,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "83": {
+          "rows": 293,
+          "cycle_min": 1,
+          "cycle_max": 293,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "84": {
+          "rows": 267,
+          "cycle_min": 1,
+          "cycle_max": 267,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "85": {
+          "rows": 188,
+          "cycle_min": 1,
+          "cycle_max": 188,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "86": {
+          "rows": 278,
+          "cycle_min": 1,
+          "cycle_max": 278,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "87": {
+          "rows": 178,
+          "cycle_min": 1,
+          "cycle_max": 178,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "88": {
+          "rows": 213,
+          "cycle_min": 1,
+          "cycle_max": 213,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "89": {
+          "rows": 217,
+          "cycle_min": 1,
+          "cycle_max": 217,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "90": {
+          "rows": 154,
+          "cycle_min": 1,
+          "cycle_max": 154,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "91": {
+          "rows": 135,
+          "cycle_min": 1,
+          "cycle_max": 135,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "92": {
+          "rows": 341,
+          "cycle_min": 1,
+          "cycle_max": 341,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "93": {
+          "rows": 155,
+          "cycle_min": 1,
+          "cycle_max": 155,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "94": {
+          "rows": 258,
+          "cycle_min": 1,
+          "cycle_max": 258,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "95": {
+          "rows": 283,
+          "cycle_min": 1,
+          "cycle_max": 283,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "96": {
+          "rows": 336,
+          "cycle_min": 1,
+          "cycle_max": 336,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "97": {
+          "rows": 202,
+          "cycle_min": 1,
+          "cycle_max": 202,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "98": {
+          "rows": 156,
+          "cycle_min": 1,
+          "cycle_max": 156,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "99": {
+          "rows": 185,
+          "cycle_min": 1,
+          "cycle_max": 185,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "100": {
+          "rows": 200,
+          "cycle_min": 1,
+          "cycle_max": 200,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        }
+      }
+    },
+    "test_FD001.txt": {
+      "valid_rows": 13096,
+      "finite": true,
+      "integer_key_or_label": true,
+      "missing_by_column": {
+        "unit": 0,
+        "cycle": 0,
+        "setting_1": 0,
+        "setting_2": 0,
+        "setting_3": 0,
+        "sensor_01": 0,
+        "sensor_02": 0,
+        "sensor_03": 0,
+        "sensor_04": 0,
+        "sensor_05": 0,
+        "sensor_06": 0,
+        "sensor_07": 0,
+        "sensor_08": 0,
+        "sensor_09": 0,
+        "sensor_10": 0,
+        "sensor_11": 0,
+        "sensor_12": 0,
+        "sensor_13": 0,
+        "sensor_14": 0,
+        "sensor_15": 0,
+        "sensor_16": 0,
+        "sensor_17": 0,
+        "sensor_18": 0,
+        "sensor_19": 0,
+        "sensor_20": 0,
+        "sensor_21": 0
+      },
+      "non_numeric_by_column": {
+        "unit": 0,
+        "cycle": 0,
+        "setting_1": 0,
+        "setting_2": 0,
+        "setting_3": 0,
+        "sensor_01": 0,
+        "sensor_02": 0,
+        "sensor_03": 0,
+        "sensor_04": 0,
+        "sensor_05": 0,
+        "sensor_06": 0,
+        "sensor_07": 0,
+        "sensor_08": 0,
+        "sensor_09": 0,
+        "sensor_10": 0,
+        "sensor_11": 0,
+        "sensor_12": 0,
+        "sensor_13": 0,
+        "sensor_14": 0,
+        "sensor_15": 0,
+        "sensor_16": 0,
+        "sensor_17": 0,
+        "sensor_18": 0,
+        "sensor_19": 0,
+        "sensor_20": 0,
+        "sensor_21": 0
+      },
+      "non_finite_by_column": {
+        "unit": 0,
+        "cycle": 0,
+        "setting_1": 0,
+        "setting_2": 0,
+        "setting_3": 0,
+        "sensor_01": 0,
+        "sensor_02": 0,
+        "sensor_03": 0,
+        "sensor_04": 0,
+        "sensor_05": 0,
+        "sensor_06": 0,
+        "sensor_07": 0,
+        "sensor_08": 0,
+        "sensor_09": 0,
+        "sensor_10": 0,
+        "sensor_11": 0,
+        "sensor_12": 0,
+        "sensor_13": 0,
+        "sensor_14": 0,
+        "sensor_15": 0,
+        "sensor_16": 0,
+        "sensor_17": 0,
+        "sensor_18": 0,
+        "sensor_19": 0,
+        "sensor_20": 0,
+        "sensor_21": 0
+      },
+      "duplicate_rows": 0,
+      "duplicate_keys": 0,
+      "order_anomalies": 0,
+      "units": {
+        "1": {
+          "rows": 31,
+          "cycle_min": 1,
+          "cycle_max": 31,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "2": {
+          "rows": 49,
+          "cycle_min": 1,
+          "cycle_max": 49,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "3": {
+          "rows": 126,
+          "cycle_min": 1,
+          "cycle_max": 126,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "4": {
+          "rows": 106,
+          "cycle_min": 1,
+          "cycle_max": 106,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "5": {
+          "rows": 98,
+          "cycle_min": 1,
+          "cycle_max": 98,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "6": {
+          "rows": 105,
+          "cycle_min": 1,
+          "cycle_max": 105,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "7": {
+          "rows": 160,
+          "cycle_min": 1,
+          "cycle_max": 160,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "8": {
+          "rows": 166,
+          "cycle_min": 1,
+          "cycle_max": 166,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "9": {
+          "rows": 55,
+          "cycle_min": 1,
+          "cycle_max": 55,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "10": {
+          "rows": 192,
+          "cycle_min": 1,
+          "cycle_max": 192,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "11": {
+          "rows": 83,
+          "cycle_min": 1,
+          "cycle_max": 83,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "12": {
+          "rows": 217,
+          "cycle_min": 1,
+          "cycle_max": 217,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "13": {
+          "rows": 195,
+          "cycle_min": 1,
+          "cycle_max": 195,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "14": {
+          "rows": 46,
+          "cycle_min": 1,
+          "cycle_max": 46,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "15": {
+          "rows": 76,
+          "cycle_min": 1,
+          "cycle_max": 76,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "16": {
+          "rows": 113,
+          "cycle_min": 1,
+          "cycle_max": 113,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "17": {
+          "rows": 165,
+          "cycle_min": 1,
+          "cycle_max": 165,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "18": {
+          "rows": 133,
+          "cycle_min": 1,
+          "cycle_max": 133,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "19": {
+          "rows": 135,
+          "cycle_min": 1,
+          "cycle_max": 135,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "20": {
+          "rows": 184,
+          "cycle_min": 1,
+          "cycle_max": 184,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "21": {
+          "rows": 148,
+          "cycle_min": 1,
+          "cycle_max": 148,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "22": {
+          "rows": 39,
+          "cycle_min": 1,
+          "cycle_max": 39,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "23": {
+          "rows": 130,
+          "cycle_min": 1,
+          "cycle_max": 130,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "24": {
+          "rows": 186,
+          "cycle_min": 1,
+          "cycle_max": 186,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "25": {
+          "rows": 48,
+          "cycle_min": 1,
+          "cycle_max": 48,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "26": {
+          "rows": 76,
+          "cycle_min": 1,
+          "cycle_max": 76,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "27": {
+          "rows": 140,
+          "cycle_min": 1,
+          "cycle_max": 140,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "28": {
+          "rows": 158,
+          "cycle_min": 1,
+          "cycle_max": 158,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "29": {
+          "rows": 171,
+          "cycle_min": 1,
+          "cycle_max": 171,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "30": {
+          "rows": 143,
+          "cycle_min": 1,
+          "cycle_max": 143,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "31": {
+          "rows": 196,
+          "cycle_min": 1,
+          "cycle_max": 196,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "32": {
+          "rows": 145,
+          "cycle_min": 1,
+          "cycle_max": 145,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "33": {
+          "rows": 50,
+          "cycle_min": 1,
+          "cycle_max": 50,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "34": {
+          "rows": 203,
+          "cycle_min": 1,
+          "cycle_max": 203,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "35": {
+          "rows": 198,
+          "cycle_min": 1,
+          "cycle_max": 198,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "36": {
+          "rows": 126,
+          "cycle_min": 1,
+          "cycle_max": 126,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "37": {
+          "rows": 121,
+          "cycle_min": 1,
+          "cycle_max": 121,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "38": {
+          "rows": 125,
+          "cycle_min": 1,
+          "cycle_max": 125,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "39": {
+          "rows": 37,
+          "cycle_min": 1,
+          "cycle_max": 37,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "40": {
+          "rows": 133,
+          "cycle_min": 1,
+          "cycle_max": 133,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "41": {
+          "rows": 123,
+          "cycle_min": 1,
+          "cycle_max": 123,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "42": {
+          "rows": 156,
+          "cycle_min": 1,
+          "cycle_max": 156,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "43": {
+          "rows": 172,
+          "cycle_min": 1,
+          "cycle_max": 172,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "44": {
+          "rows": 54,
+          "cycle_min": 1,
+          "cycle_max": 54,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "45": {
+          "rows": 152,
+          "cycle_min": 1,
+          "cycle_max": 152,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "46": {
+          "rows": 146,
+          "cycle_min": 1,
+          "cycle_max": 146,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "47": {
+          "rows": 73,
+          "cycle_min": 1,
+          "cycle_max": 73,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "48": {
+          "rows": 78,
+          "cycle_min": 1,
+          "cycle_max": 78,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "49": {
+          "rows": 303,
+          "cycle_min": 1,
+          "cycle_max": 303,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "50": {
+          "rows": 74,
+          "cycle_min": 1,
+          "cycle_max": 74,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "51": {
+          "rows": 144,
+          "cycle_min": 1,
+          "cycle_max": 144,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "52": {
+          "rows": 189,
+          "cycle_min": 1,
+          "cycle_max": 189,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "53": {
+          "rows": 164,
+          "cycle_min": 1,
+          "cycle_max": 164,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "54": {
+          "rows": 121,
+          "cycle_min": 1,
+          "cycle_max": 121,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "55": {
+          "rows": 113,
+          "cycle_min": 1,
+          "cycle_max": 113,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "56": {
+          "rows": 136,
+          "cycle_min": 1,
+          "cycle_max": 136,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "57": {
+          "rows": 160,
+          "cycle_min": 1,
+          "cycle_max": 160,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "58": {
+          "rows": 176,
+          "cycle_min": 1,
+          "cycle_max": 176,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "59": {
+          "rows": 94,
+          "cycle_min": 1,
+          "cycle_max": 94,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "60": {
+          "rows": 147,
+          "cycle_min": 1,
+          "cycle_max": 147,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "61": {
+          "rows": 159,
+          "cycle_min": 1,
+          "cycle_max": 159,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "62": {
+          "rows": 232,
+          "cycle_min": 1,
+          "cycle_max": 232,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "63": {
+          "rows": 155,
+          "cycle_min": 1,
+          "cycle_max": 155,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "64": {
+          "rows": 168,
+          "cycle_min": 1,
+          "cycle_max": 168,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "65": {
+          "rows": 71,
+          "cycle_min": 1,
+          "cycle_max": 71,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "66": {
+          "rows": 147,
+          "cycle_min": 1,
+          "cycle_max": 147,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "67": {
+          "rows": 71,
+          "cycle_min": 1,
+          "cycle_max": 71,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "68": {
+          "rows": 187,
+          "cycle_min": 1,
+          "cycle_max": 187,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "69": {
+          "rows": 54,
+          "cycle_min": 1,
+          "cycle_max": 54,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "70": {
+          "rows": 152,
+          "cycle_min": 1,
+          "cycle_max": 152,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "71": {
+          "rows": 68,
+          "cycle_min": 1,
+          "cycle_max": 68,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "72": {
+          "rows": 131,
+          "cycle_min": 1,
+          "cycle_max": 131,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "73": {
+          "rows": 112,
+          "cycle_min": 1,
+          "cycle_max": 112,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "74": {
+          "rows": 137,
+          "cycle_min": 1,
+          "cycle_max": 137,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "75": {
+          "rows": 88,
+          "cycle_min": 1,
+          "cycle_max": 88,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "76": {
+          "rows": 205,
+          "cycle_min": 1,
+          "cycle_max": 205,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "77": {
+          "rows": 162,
+          "cycle_min": 1,
+          "cycle_max": 162,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "78": {
+          "rows": 72,
+          "cycle_min": 1,
+          "cycle_max": 72,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "79": {
+          "rows": 101,
+          "cycle_min": 1,
+          "cycle_max": 101,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "80": {
+          "rows": 133,
+          "cycle_min": 1,
+          "cycle_max": 133,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "81": {
+          "rows": 213,
+          "cycle_min": 1,
+          "cycle_max": 213,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "82": {
+          "rows": 162,
+          "cycle_min": 1,
+          "cycle_max": 162,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "83": {
+          "rows": 73,
+          "cycle_min": 1,
+          "cycle_max": 73,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "84": {
+          "rows": 172,
+          "cycle_min": 1,
+          "cycle_max": 172,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "85": {
+          "rows": 34,
+          "cycle_min": 1,
+          "cycle_max": 34,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "86": {
+          "rows": 110,
+          "cycle_min": 1,
+          "cycle_max": 110,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "87": {
+          "rows": 56,
+          "cycle_min": 1,
+          "cycle_max": 56,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "88": {
+          "rows": 68,
+          "cycle_min": 1,
+          "cycle_max": 68,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "89": {
+          "rows": 177,
+          "cycle_min": 1,
+          "cycle_max": 177,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "90": {
+          "rows": 146,
+          "cycle_min": 1,
+          "cycle_max": 146,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "91": {
+          "rows": 234,
+          "cycle_min": 1,
+          "cycle_max": 234,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "92": {
+          "rows": 150,
+          "cycle_min": 1,
+          "cycle_max": 150,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "93": {
+          "rows": 244,
+          "cycle_min": 1,
+          "cycle_max": 244,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "94": {
+          "rows": 133,
+          "cycle_min": 1,
+          "cycle_max": 133,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "95": {
+          "rows": 89,
+          "cycle_min": 1,
+          "cycle_max": 89,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "96": {
+          "rows": 97,
+          "cycle_min": 1,
+          "cycle_max": 97,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "97": {
+          "rows": 134,
+          "cycle_min": 1,
+          "cycle_max": 134,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "98": {
+          "rows": 121,
+          "cycle_min": 1,
+          "cycle_max": 121,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "99": {
+          "rows": 97,
+          "cycle_min": 1,
+          "cycle_max": 97,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        },
+        "100": {
+          "rows": 198,
+          "cycle_min": 1,
+          "cycle_max": 198,
+          "order_anomalies": 0,
+          "missing_cycles": []
+        }
+      }
+    },
+    "RUL_FD001.txt": {
+      "valid_rows": 100,
+      "finite": true,
+      "integer_key_or_label": true,
+      "missing_by_column": {
+        "endpoint_rul": 0
+      },
+      "non_numeric_by_column": {
+        "endpoint_rul": 0
+      },
+      "non_finite_by_column": {
+        "endpoint_rul": 0
+      },
+      "duplicate_rows": 29
+    }
+  },
+  "rul_mapping_complete": true
+}

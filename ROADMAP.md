@@ -29,6 +29,7 @@
 ## M2 FD001 來源與資料定義
 
 - **狀態（2026-11-23）** COMMAND_DISPATCHED，已完成本機 Profile、NASA 來源比對與重跑核對。經推送並核對遠端的本版交付為 READY_FOR_BRAIN_REVIEW。Research 驗收 PENDING_BRAIN_REVIEW，MAIN 最終驗收 PENDING。M3 等待 MAIN 另行授權。
+- **修訂（2026-12-03）** LOCAL_TRUSTED_FILES 已派發。學生與 MAIN 採 USER_TRUSTED_LOCAL，三檔驗證 PASS 且歷史雜湊一致。本版已完成母體標準差、raw 索引、趨勢與 Data Contract，推送並讀回核對後交付狀態為 READY_FOR_BRAIN_REVIEW。Research 驗收 PENDING_BRAIN_REVIEW，MAIN 最終驗收 PENDING。M1 維持 DEFERRED、驗收未完成，M3 等待 MAIN 另行授權。
 
 - **目標** 確立 FD001 資料身分、欄位及分析定義。
 - **輸入** 學生指定的本地 FD001 資料夾及可取得的來源說明。

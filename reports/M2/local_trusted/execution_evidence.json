@@ -1,0 +1,141 @@
+{
+  "cwd": "C:\\Users\\User\\Desktop\\20261123_AI\\20261123_AI",
+  "python": "3.15.2",
+  "os": "Windows-11-10.0.26200-SP0",
+  "dependencies": "Python standard library only",
+  "runs": [
+    {
+      "command": "python scripts/m2_fd001_profile.py --data-dir data/FD001 --output reports/M2/local_trusted/dataset_profile.json --revision-dir reports/M2/local_trusted",
+      "start": "2026-12-03T11:55:50.871673+08:00",
+      "end": "2026-12-03T11:55:52.602525+08:00",
+      "exit_code": 0,
+      "stdout": "2026-12-03T11:55:52.010876+08:00 DATA_VALIDATION=PASS\n2026-12-03T11:55:52.019969+08:00 START_QUALITY_AND_TRENDS\ntrain_FD001.txt: rows=20631 columns=26 sha256=963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8\ntest_FD001.txt: rows=13096 columns=26 sha256=3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851\nRUL_FD001.txt: rows=100 columns=1 sha256=a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca\n",
+      "stderr": "",
+      "sha256_before": {
+        "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+        "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+        "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+      },
+      "sha256_after": {
+        "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+        "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+        "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+      }
+    },
+    {
+      "command": "python scripts/m2_fd001_profile.py --data-dir data/FD001 --output reports/M2/m2-rerun-qy0_4owr/dataset_profile.json --revision-dir reports/M2/m2-rerun-qy0_4owr",
+      "start": "2026-12-03T11:55:52.616163+08:00",
+      "end": "2026-12-03T11:55:54.270429+08:00",
+      "exit_code": 0,
+      "stdout": "2026-12-03T11:55:53.557878+08:00 DATA_VALIDATION=PASS\n2026-12-03T11:55:53.568750+08:00 START_QUALITY_AND_TRENDS\ntrain_FD001.txt: rows=20631 columns=26 sha256=963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8\ntest_FD001.txt: rows=13096 columns=26 sha256=3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851\nRUL_FD001.txt: rows=100 columns=1 sha256=a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca\n",
+      "stderr": "",
+      "sha256_before": {
+        "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+        "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+        "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+      },
+      "sha256_after": {
+        "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+        "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+        "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+      }
+    },
+    {
+      "command": "python reports/M2/verify_profile.py data/FD001 reports/M2/local_trusted/dataset_profile.json --revision-dir reports/M2/local_trusted",
+      "start": "2026-12-03T11:55:54.518325+08:00",
+      "end": "2026-12-03T11:55:59.235464+08:00",
+      "exit_code": 0,
+      "stdout": "PASS train_FD001.txt: shape, field order, hashes, blanks, duplicates, missing, and all exact summaries\nPASS sample train_FD001.txt: Unit=1 Cycle=1 line=1 Sensor=2 position=7 raw_value=641.82\nPASS sample train_FD001.txt: Unit=1 Cycle=192 line=192 Sensor=2 position=7 raw_value=643.54\nPASS sample train_FD001.txt: Unit=51 Cycle=1 line=9910 Sensor=9 position=14 raw_value=9065.98\nPASS sample train_FD001.txt: Unit=51 Cycle=213 line=10122 Sensor=9 position=14 raw_value=9244.59\nPASS sample train_FD001.txt: Unit=100 Cycle=1 line=20432 Sensor=21 position=26 raw_value=23.3899\nPASS sample train_FD001.txt: Unit=100 Cycle=200 line=20631 Sensor=21 position=26 raw_value=23.0522\nPASS train_FD001.txt: all Unit ranges, keys, order, gaps and constant classifications\nPASS test_FD001.txt: shape, field order, hashes, blanks, duplicates, missing, and all exact summaries\nPASS sample test_FD001.txt: Unit=1 Cycle=1 line=1 Sensor=2 position=7 raw_value=643.02\nPASS sample test_FD001.txt: Unit=1 Cycle=31 line=31 Sensor=2 position=7 raw_value=642.58\nPASS sample test_FD001.txt: Unit=51 Cycle=1 line=6340 Sensor=9 position=14 raw_value=9047.93\nPASS sample test_FD001.txt: Unit=51 Cycle=144 line=6483 Sensor=9 position=14 raw_value=9053.37\nPASS sample test_FD001.txt: Unit=100 Cycle=1 line=12899 Sensor=21 position=26 raw_value=23.3087\nPASS sample test_FD001.txt: Unit=100 Cycle=198 line=13096 Sensor=21 position=26 raw_value=23.1855\nPASS test_FD001.txt: all Unit ranges, keys, order, gaps and constant classifications\nPASS RUL_FD001.txt: shape, field order, hashes, blanks, duplicates, missing, and all exact summaries\nPASS full train/test physical indexes and all RUL alignments\nPASS train_u1_s02: 192 CSV values, SVG points, and exact endpoint/min/max observations\nPASS train_u1_s09: 192 CSV values, SVG points, and exact endpoint/min/max observations\nPASS train_u51_s02: 213 CSV values, SVG points, and exact endpoint/min/max observations\nPASS train_u51_s09: 213 CSV values, SVG points, and exact endpoint/min/max observations\nPASS query example: train Unit 1 Cycle 1, line 1, column 7, value 641.82\n",
+      "stderr": "",
+      "sha256_before": {
+        "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+        "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+        "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+      },
+      "sha256_after": {
+        "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+        "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+        "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+      }
+    }
+  ],
+  "initial_sha256": {
+    "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+    "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+    "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+  },
+  "established_profile_sha256": {
+    "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+    "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+    "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+  },
+  "matches_historical_inputs": {
+    "train_FD001.txt": true,
+    "test_FD001.txt": true,
+    "RUL_FD001.txt": true
+  },
+  "reproduction": {
+    "dataset_profile.json": {
+      "byte_identical": true,
+      "sha256": "bdde3f24ea19c90e47028bb099c3859127e9ccaefde5e2e77b3183060280a7a7"
+    },
+    "manifest.json": {
+      "byte_identical": true,
+      "sha256": "c8852bf9795fc9a59c6fb355bdba618d26a7d62d4cd0138cab239813746fdca3"
+    },
+    "query_example.json": {
+      "byte_identical": true,
+      "sha256": "f45993f08055cf768e3720700b91d62fda8e65fa1f2a43c10de2c1653b4d3838"
+    },
+    "raw_index.json": {
+      "byte_identical": true,
+      "sha256": "15516810e74166e6a978d06627d4732394eb7b92b6bb122ba6f72edc1cdc2d69"
+    },
+    "train_u1_s02.csv": {
+      "byte_identical": true,
+      "sha256": "717e7ec399a78300ad33be66ff293ae8dbb0989e69ba7cd452e0b577de1449c1"
+    },
+    "train_u1_s02.svg": {
+      "byte_identical": true,
+      "sha256": "cd874f320ba5878f877a2b338d52e3bc34980c15bfc48b840e23715b66a8352a"
+    },
+    "train_u1_s09.csv": {
+      "byte_identical": true,
+      "sha256": "64acdf18f680423592ef2cf9f323b0687da88c630664fcd116ff5e3a4c6ad014"
+    },
+    "train_u1_s09.svg": {
+      "byte_identical": true,
+      "sha256": "8f9d84fd177da5578be1569059a642633a7b228208ecff8d0c248c7ea0d050e1"
+    },
+    "train_u51_s02.csv": {
+      "byte_identical": true,
+      "sha256": "b3a00bdbf4d81fed8d7f6a184842d2e3ad94e85879b0a91e8cbd28c30394aba6"
+    },
+    "train_u51_s02.svg": {
+      "byte_identical": true,
+      "sha256": "787235aa8fd37c9b6283f8d18bbd45933206c892ee9dba23ccc282dd11462c49"
+    },
+    "train_u51_s09.csv": {
+      "byte_identical": true,
+      "sha256": "2d79711a5bdd428c52c90e26c016f5af6e90b7274da307957db6af36abbb72e9"
+    },
+    "train_u51_s09.svg": {
+      "byte_identical": true,
+      "sha256": "f45745aa3498d26077d61b3053b0563b2ae7df78b9c1659ce59ce9d7607b5678"
+    },
+    "trend_observations.json": {
+      "byte_identical": true,
+      "sha256": "747cc1c0fe44b48797a25ee0d03815a6c822cdf668aeddb5c5331d5e87980401"
+    },
+    "validation.json": {
+      "byte_identical": true,
+      "sha256": "d1da292b66222548d508937a72b14301aaa4ac865e82dad158db272eeeca12db"
+    }
+  },
+  "historical_profile_comparison": {
+    "train_FD001.txt": "all prior profile fields agree",
+    "test_FD001.txt": "all prior profile fields agree",
+    "RUL_FD001.txt": "all prior profile fields agree"
+  },
+  "result": "PASS"
+}

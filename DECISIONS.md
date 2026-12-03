@@ -17,3 +17,5 @@
 | 2026-11-23 | 暫緩 M1 並直接執行 M2 | 學生調整里程碑順序，由 MAIN 核准 | 學生及 MAIN，M2-FD001-PROFILE-001 | M1 為 DEFERRED、驗收未完成。M2 先交 Research，MAIN 最終驗收 PENDING，M3 需另行授權。 |
 | 2026-11-23 | 用官方 ZIP 核對 FD001 並按檔案用途解析 | 追溯原始輸入並防止混用 train/test 同號 Unit | 學生及 MAIN，M2-FD001-PROFILE-001 | 嚴格 ASCII、空白分隔、無表頭。以精確數值判斷常數，保留重複列，異常停止。物理名稱及單位無可核對映射時標記 UNKNOWN。 |
 | 2026-11-23 | 公開提交 M2 授權衍生物 | 支援 Brain 獨立核對並保留本地原始檔 | 學生及 MAIN，M2-FD001-PROFILE-001 | 僅提交程式、報告、驗證證據與授權治理更新。原始檔與參考 ZIP 留在本地。 |
+| 2026-12-03 | M2 採 USER_TRUSTED_LOCAL | 依學生信任決策，核心可在只有三個文字檔時執行 | 學生及 MAIN，M2-FD001-PROFILE-001 LOCAL_TRUSTED_FILES | 先驗證三檔，雜湊一致才可沿用舊成果。歷史 NASA ZIP/PDF 比對留為選用功能。M1 維持 DEFERRED、M3 待另行授權。 |
+| 2026-12-03 | 驗證 PASS 後補齊可查詢索引與品質證據 | 保存物理行號、RUL 行序、趨勢和可重算統計 | 同版工單 | 原始檔維持唯讀，新增母體標準差及局部合規原始值趨勢。Research 驗收 PENDING_BRAIN_REVIEW，MAIN 最終驗收 PENDING。 |

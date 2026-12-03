@@ -50,3 +50,12 @@ GitHub MCP 回傳登入帳號 `minhanho0419-sudo`。在該認證下查詢 `minha
 - **驗收** 確認來源與欄位映射、輸入雜湊不變、Profile 可重跑、抽查一致、契約及 UNKNOWN 明確、GitHub main 已推送且可讀回。Worker 已完成本機兩次 Profile、來源位元組比對及獨立統計核對；推送與遠端證據載於 Worker Return。
 - **STOP_IF** 無法定位或確認檔案、來源或必要映射，解析不可靠、輸入改變、核對不一致且無法修復、GitHub 無法存取或驗證，或必要操作越界時停止。
 - **交付狀態** 推送及遠端核對完成後為 READY_FOR_BRAIN_REVIEW。Research 驗收為 PENDING_BRAIN_REVIEW，MAIN 最終驗收為 PENDING。
+
+### LOCAL_TRUSTED_FILES 修訂
+
+- **派發與授權** 學生於 2026-12-03 貼入 STUDENT-RESEARCH 工單，記錄 COMMAND_DISPATCHED。承接 MAIN 修訂及學生信任決策 USER_TRUSTED_LOCAL。M1 維持 DEFERRED、驗收未完成，M3 待另行授權。
+- **治理** 本次擷取、讀取與遵守的 main 為 `13437919785831c293965fa56df115a9cc8bebbc`，AGENTS.md blob 為 `dcba9f2e66cf648d2924718f1f2e245ade337dc1`，與 Research 已審版本一致。
+- **INPUT 與進度** 三個 `data/FD001` 文字檔與既有 Profile 的 SHA-256 逐一一致。先完成結構、唯一鍵與 RUL 映射驗證（PASS），再重算歷史 Profile 欄位及新增品質摘要、raw 索引、趨勢和 JSON Data Contract。NASA ZIP/PDF 比對為可選歷史功能。
+- **EXPECTED_OUTPUT 與範圍** 沿用修訂授權路徑，成果在 `reports/M2/local_trusted`，程式及證據清單見其中 `quality_and_verification.md`。原始資料及參考 ZIP 保留本地，AGENTS.md、既有 M1 成果及其他未授權檔案唯讀。
+- **驗收與 STOP_IF** 以兩次執行、輸入前後雜湊、獨立統計與 raw 行列核對、遠端 Commit 及讀回證據驗收。若結構、映射、可靠性、原檔穩定性、重跑或 GitHub 驗證失敗且無法修復，或必要操作越界，停止並提供實證。
+- **交付及回報** 本地驗證及重跑通過。推送並讀回後回報 READY_FOR_BRAIN_REVIEW 給 STUDENT-RESEARCH。Research 驗收 PENDING_BRAIN_REVIEW，MAIN 最終驗收 PENDING。

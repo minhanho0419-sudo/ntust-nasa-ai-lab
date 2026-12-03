@@ -1,0 +1,31 @@
+{
+  "request": {
+    "split": "train",
+    "unit_id": 1,
+    "cycle": 1,
+    "sensor": 2,
+    "cycle_start": 1,
+    "cycle_end": 1
+  },
+  "response": {
+    "status": "ok",
+    "dataset": "NASA C-MAPSS FD001",
+    "source_trust": "USER_TRUSTED_LOCAL",
+    "split": "train",
+    "unit_id": 1,
+    "sensor": 2,
+    "selected_cycle": 1,
+    "cycle_start": 1,
+    "cycle_end": 1,
+    "points": [
+      {
+        "cycle": 1,
+        "raw_value": "641.82",
+        "source_file": "data/FD001/train_FD001.txt",
+        "source_sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+        "physical_line": 1,
+        "column_position": 7
+      }
+    ]
+  }
+}

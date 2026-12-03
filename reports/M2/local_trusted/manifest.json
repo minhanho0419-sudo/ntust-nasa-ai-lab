@@ -1,0 +1,44 @@
+{
+  "source_trust": "USER_TRUSTED_LOCAL",
+  "files": {
+    "train_FD001.txt": {
+      "source_file": "data/FD001/train_FD001.txt",
+      "bytes": 3515356,
+      "encoding": "ASCII strict",
+      "source_sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+      "physical_lines": 20631,
+      "blank_lines": 0,
+      "width_distribution": {
+        "26": 20631
+      },
+      "valid_rows": 20631,
+      "anomaly_lines": []
+    },
+    "test_FD001.txt": {
+      "source_file": "data/FD001/test_FD001.txt",
+      "bytes": 2228855,
+      "encoding": "ASCII strict",
+      "source_sha256": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+      "physical_lines": 13096,
+      "blank_lines": 0,
+      "width_distribution": {
+        "26": 13096
+      },
+      "valid_rows": 13096,
+      "anomaly_lines": []
+    },
+    "RUL_FD001.txt": {
+      "source_file": "data/FD001/RUL_FD001.txt",
+      "bytes": 429,
+      "encoding": "ASCII strict",
+      "source_sha256": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca",
+      "physical_lines": 100,
+      "blank_lines": 0,
+      "width_distribution": {
+        "1": 100
+      },
+      "valid_rows": 100,
+      "anomaly_lines": []
+    }
+  }
+}
