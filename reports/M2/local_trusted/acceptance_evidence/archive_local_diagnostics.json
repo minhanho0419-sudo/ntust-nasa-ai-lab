@@ -1,0 +1,121 @@
+{
+  "work_item": "M2-RESEARCH-ACCEPTANCE-001",
+  "action": "ARCHIVE_AND_VERIFY",
+  "time": "2026-12-03T12:54:17.894686+08:00",
+  "cwd": "C:\\Users\\User\\Desktop\\20261123_AI\\20261123_AI",
+  "python": "3.15.2",
+  "git_executable": "C:\\Program Files\\Git\\cmd\\git.EXE",
+  "gh_executable": null,
+  "git_path_env": {
+    "GIT_DIR": null,
+    "GIT_WORK_TREE": null,
+    "GIT_COMMON_DIR": null,
+    "GIT_INDEX_FILE": null
+  },
+  "runs": [
+    {
+      "command": "git rev-parse --is-inside-work-tree",
+      "start": "2026-12-03T12:54:17.898732+08:00",
+      "end": "2026-12-03T12:54:17.944228+08:00",
+      "exit_code": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "command": "git rev-parse --show-toplevel",
+      "start": "2026-12-03T12:54:17.944253+08:00",
+      "end": "2026-12-03T12:54:17.982972+08:00",
+      "exit_code": 0,
+      "stdout": "C:/Users/User/Desktop/20261123_AI/20261123_AI\n",
+      "stderr": ""
+    },
+    {
+      "command": "git rev-parse HEAD",
+      "start": "2026-12-03T12:54:17.983000+08:00",
+      "end": "2026-12-03T12:54:18.022270+08:00",
+      "exit_code": 0,
+      "stdout": "0628c49e8389a60e83891fdf2b134e89e14ae01e\n",
+      "stderr": ""
+    },
+    {
+      "command": "git branch --show-current",
+      "start": "2026-12-03T12:54:18.022294+08:00",
+      "end": "2026-12-03T12:54:18.062348+08:00",
+      "exit_code": 0,
+      "stdout": "main\n",
+      "stderr": ""
+    },
+    {
+      "command": "git remote get-url origin",
+      "start": "2026-12-03T12:54:18.062373+08:00",
+      "end": "2026-12-03T12:54:18.102386+08:00",
+      "exit_code": 0,
+      "stdout": "https://github.com/minhanho0419-sudo/ntust-nasa-ai-lab.git\n",
+      "stderr": ""
+    },
+    {
+      "command": "git status --porcelain=v1",
+      "start": "2026-12-03T12:54:18.102414+08:00",
+      "end": "2026-12-03T12:54:18.140116+08:00",
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: this operation must be run in a work tree\n"
+    },
+    {
+      "command": "git config --show-origin --get core.bare",
+      "start": "2026-12-03T12:54:18.140140+08:00",
+      "end": "2026-12-03T12:54:18.181354+08:00",
+      "exit_code": 0,
+      "stdout": "file:.git/config\tfalse\n",
+      "stderr": ""
+    },
+    {
+      "command": "git config --show-origin --get core.worktree",
+      "start": "2026-12-03T12:54:18.181378+08:00",
+      "end": "2026-12-03T12:54:18.224907+08:00",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "git --git-dir=.git --work-tree=. status --porcelain=v1",
+      "start": "2026-12-03T12:54:18.224931+08:00",
+      "end": "2026-12-03T12:54:18.262423+08:00",
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: this operation must be run in a work tree\n"
+    },
+    {
+      "command": "gh auth status",
+      "start": "2026-12-03T12:54:18.262447+08:00",
+      "exit_code": null,
+      "error_type": "EXECUTABLE_NOT_FOUND",
+      "stderr": "[WinError 2] 系統找不到指定的檔案。"
+    },
+    {
+      "command": "gh api user --jq .login",
+      "start": "2026-12-03T12:54:18.267419+08:00",
+      "exit_code": null,
+      "error_type": "EXECUTABLE_NOT_FOUND",
+      "stderr": "[WinError 2] 系統找不到指定的檔案。"
+    },
+    {
+      "command": "gh api graphql -f query={repository(owner:\\\"minhanho0419-sudo\\\",name:\\\"ntust-nasa-ai-lab\\\"){viewerPermission}}",
+      "start": "2026-12-03T12:54:18.277964+08:00",
+      "exit_code": null,
+      "error_type": "EXECUTABLE_NOT_FOUND",
+      "stderr": "[WinError 2] 系統找不到指定的檔案。"
+    },
+    {
+      "command": "git ls-remote origin refs/heads/main",
+      "start": "2026-12-03T12:54:18.291656+08:00",
+      "end": "2026-12-03T12:54:18.394486+08:00",
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: unable to access 'https://github.com/minhanho0419-sudo/ntust-nasa-ai-lab.git/': Could not resolve host: github.com\n"
+    }
+  ],
+  "git_status": "UNVERIFIED",
+  "archive_status": "BLOCKED",
+  "reason": "Reliable local work-tree status unavailable; gh CLI unavailable. Existing integration403 is separate historical evidence."
+}

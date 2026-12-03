@@ -19,3 +19,5 @@
 | 2026-11-23 | 公開提交 M2 授權衍生物 | 支援 Brain 獨立核對並保留本地原始檔 | 學生及 MAIN，M2-FD001-PROFILE-001 | 僅提交程式、報告、驗證證據與授權治理更新。原始檔與參考 ZIP 留在本地。 |
 | 2026-12-03 | M2 採 USER_TRUSTED_LOCAL | 依學生信任決策，核心可在只有三個文字檔時執行 | 學生及 MAIN，M2-FD001-PROFILE-001 LOCAL_TRUSTED_FILES | 先驗證三檔，雜湊一致才可沿用舊成果。歷史 NASA ZIP/PDF 比對留為選用功能。M1 維持 DEFERRED、M3 待另行授權。 |
 | 2026-12-03 | 驗證 PASS 後補齊可查詢索引與品質證據 | 保存物理行號、RUL 行序、趨勢和可重算統計 | 同版工單 | 原始檔維持唯讀，新增母體標準差及局部合規原始值趨勢。Research 驗收 PENDING_BRAIN_REVIEW，MAIN 最終驗收 PENDING。 |
+
+| 2026-12-03 | 追加 M2 Research 原文及證據封存 | 保留原審查及兩類歷史診斷，供獨立讀回 | MAIN 封存授權及 STUDENT-RESEARCH 接續工單 M2-RESEARCH-ACCEPTANCE-001 | 學生本機 Git 工作樹、狀態及遠端 main 讀取成功，均以 Exit Code 0 完成。本機 HEAD、GitHub main、審查版本及治理版本相同。先前 GitHub integration HTTP 403、受限環境的工作樹及 DNS 診斷保留為歷史證據。SUBSTANTIVE_REVIEW=PASS（沿用 Research 原審查）。正式交付待本地 Git Push，之後由 STUDENT-RESEARCH 獨立從 GitHub 固定 Commit 讀回。MAIN_FINAL_ACCEPTANCE=PENDING。 |

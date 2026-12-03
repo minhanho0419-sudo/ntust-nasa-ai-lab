@@ -59,3 +59,8 @@ GitHub MCP 回傳登入帳號 `minhanho0419-sudo`。在該認證下查詢 `minha
 - **EXPECTED_OUTPUT 與範圍** 沿用修訂授權路徑，成果在 `reports/M2/local_trusted`，程式及證據清單見其中 `quality_and_verification.md`。原始資料及參考 ZIP 保留本地，AGENTS.md、既有 M1 成果及其他未授權檔案唯讀。
 - **驗收與 STOP_IF** 以兩次執行、輸入前後雜湊、獨立統計與 raw 行列核對、遠端 Commit 及讀回證據驗收。若結構、映射、可靠性、原檔穩定性、重跑或 GitHub 驗證失敗且無法修復，或必要操作越界，停止並提供實證。
 - **交付及回報** 本地驗證及重跑通過。推送並讀回後回報 READY_FOR_BRAIN_REVIEW 給 STUDENT-RESEARCH。Research 驗收 PENDING_BRAIN_REVIEW，MAIN 最終驗收 PENDING。
+
+
+## M2-RESEARCH-ACCEPTANCE-001 · RESUME_ARCHIVE_AND_VERIFY
+
+2026-12-03 已派發（COMMAND_DISPATCHED），沿用 MAIN 封存授權及 STUDENT-RESEARCH 接續工單。審查及治理 Commit 為 `0628c49e8389a60e83891fdf2b134e89e14ae01e`。已核對兩份原文的指定 SHA-256，完整保存兩份紀錄與四份既有證據。學生本機 Git 工作樹、狀態及遠端 main 讀取成功，均以 Exit Code 0 完成。本機 HEAD、GitHub main、審查版本及治理版本相同。先前 GitHub integration HTTP 403、受限環境的工作樹及 DNS 診斷保留為歷史證據。SUBSTANTIVE_REVIEW=PASS（沿用 Research 原審查）。正式交付待本地 Git Push，之後由 STUDENT-RESEARCH 獨立從 GitHub 固定 Commit 讀回。MAIN_FINAL_ACCEPTANCE=PENDING。工單限定本次封存及遠端交付，M3–M5 等待授權。RETURN_TO=STUDENT-RESEARCH。

@@ -68,3 +68,8 @@
 - **驗收** 重現啟動、選擇、趨勢、來源及 Prompt 複製全流程。MAIN 核對 GitHub 交付版本與實際驗證版本一致。
 - **STOP_IF** 核心流程失敗或版本無法確認，停止並回報。
 - **下一角色** 學生接收成果。
+
+
+### M2 Research 審查紀錄封存 · 2026-12-03
+
+學生本機 Git 工作樹、狀態及遠端 main 讀取成功，均以 Exit Code 0 完成。本機 HEAD、GitHub main、審查版本及治理版本相同。先前 GitHub integration HTTP 403、受限環境的工作樹及 DNS 診斷保留為歷史證據。SUBSTANTIVE_REVIEW=PASS（沿用 Research 原審查）。正式交付待本地 Git Push，之後由 STUDENT-RESEARCH 獨立從 GitHub 固定 Commit 讀回。MAIN_FINAL_ACCEPTANCE=PENDING。 M1 維持 DEFERRED，M3–M5 等待授權。

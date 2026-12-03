@@ -1,0 +1,253 @@
+{
+  "work_item": "M2-RESEARCH-ACCEPTANCE-001",
+  "reviewed_commit": "0628c49e8389a60e83891fdf2b134e89e14ae01e",
+  "cwd": "C:\\Users\\User\\Desktop\\20261123_AI\\20261123_AI",
+  "python": "3.15.2",
+  "os": "Windows-11-10.0.26200-SP0",
+  "start": "2026-12-03T12:34:23.949942+08:00",
+  "runs": [
+    {
+      "command": "git --work-tree C:\\Users\\User\\Desktop\\20261123_AI\\20261123_AI status --porcelain=v1",
+      "start": "2026-12-03T12:34:23.982473+08:00",
+      "end": "2026-12-03T12:34:24.021852+08:00",
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: cannot come back to cwd: Permission denied\n"
+    },
+    {
+      "command": "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\python.exe scripts/m2_fd001_profile.py --data-dir data/FD001 --output C:\\Users\\User\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b03b698f-b488-4ec2-ae2b-6bebf2153ca9}\\Temp\\m2-acceptance-idy4im4x\\dataset_profile.json --revision-dir C:\\Users\\User\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b03b698f-b488-4ec2-ae2b-6bebf2153ca9}\\Temp\\m2-acceptance-idy4im4x",
+      "start": "2026-12-03T12:34:24.023625+08:00",
+      "end": "2026-12-03T12:34:25.959449+08:00",
+      "exit_code": 0,
+      "stdout": "2026-12-03T12:34:25.279143+08:00 DATA_VALIDATION=PASS\n2026-12-03T12:34:25.286441+08:00 START_QUALITY_AND_TRENDS\ntrain_FD001.txt: rows=20631 columns=26 sha256=963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8\ntest_FD001.txt: rows=13096 columns=26 sha256=3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851\nRUL_FD001.txt: rows=100 columns=1 sha256=a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca\n",
+      "stderr": ""
+    },
+    {
+      "command": "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python315\\python.exe reports/M2/verify_profile.py data/FD001 reports/M2/local_trusted/dataset_profile.json --revision-dir reports/M2/local_trusted",
+      "start": "2026-12-03T12:34:26.101043+08:00",
+      "end": "2026-12-03T12:34:30.482162+08:00",
+      "exit_code": 0,
+      "stdout": "PASS train_FD001.txt: shape, field order, hashes, blanks, duplicates, missing, and all exact summaries\nPASS sample train_FD001.txt: Unit=1 Cycle=1 line=1 Sensor=2 position=7 raw_value=641.82\nPASS sample train_FD001.txt: Unit=1 Cycle=192 line=192 Sensor=2 position=7 raw_value=643.54\nPASS sample train_FD001.txt: Unit=51 Cycle=1 line=9910 Sensor=9 position=14 raw_value=9065.98\nPASS sample train_FD001.txt: Unit=51 Cycle=213 line=10122 Sensor=9 position=14 raw_value=9244.59\nPASS sample train_FD001.txt: Unit=100 Cycle=1 line=20432 Sensor=21 position=26 raw_value=23.3899\nPASS sample train_FD001.txt: Unit=100 Cycle=200 line=20631 Sensor=21 position=26 raw_value=23.0522\nPASS train_FD001.txt: all Unit ranges, keys, order, gaps and constant classifications\nPASS test_FD001.txt: shape, field order, hashes, blanks, duplicates, missing, and all exact summaries\nPASS sample test_FD001.txt: Unit=1 Cycle=1 line=1 Sensor=2 position=7 raw_value=643.02\nPASS sample test_FD001.txt: Unit=1 Cycle=31 line=31 Sensor=2 position=7 raw_value=642.58\nPASS sample test_FD001.txt: Unit=51 Cycle=1 line=6340 Sensor=9 position=14 raw_value=9047.93\nPASS sample test_FD001.txt: Unit=51 Cycle=144 line=6483 Sensor=9 position=14 raw_value=9053.37\nPASS sample test_FD001.txt: Unit=100 Cycle=1 line=12899 Sensor=21 position=26 raw_value=23.3087\nPASS sample test_FD001.txt: Unit=100 Cycle=198 line=13096 Sensor=21 position=26 raw_value=23.1855\nPASS test_FD001.txt: all Unit ranges, keys, order, gaps and constant classifications\nPASS RUL_FD001.txt: shape, field order, hashes, blanks, duplicates, missing, and all exact summaries\nPASS full train/test physical indexes and all RUL alignments\nPASS train_u1_s02: 192 CSV values, SVG points, and exact endpoint/min/max observations\nPASS train_u1_s09: 192 CSV values, SVG points, and exact endpoint/min/max observations\nPASS train_u51_s02: 213 CSV values, SVG points, and exact endpoint/min/max observations\nPASS train_u51_s09: 213 CSV values, SVG points, and exact endpoint/min/max observations\nPASS query example: train Unit 1 Cycle 1, line 1, column 7, value 641.82\n",
+      "stderr": ""
+    }
+  ],
+  "blob_checks": {
+    "AGENTS.md": {
+      "expected": "dcba9f2e66cf648d2924718f1f2e245ade337dc1",
+      "actual": "dcba9f2e66cf648d2924718f1f2e245ade337dc1",
+      "match": true
+    },
+    "DECISIONS.md": {
+      "expected": "d98247b6ff9e197b488ffccea06e5591310fd549",
+      "actual": "d98247b6ff9e197b488ffccea06e5591310fd549",
+      "match": true
+    },
+    "ROADMAP.md": {
+      "expected": "bddc5cf0a5e24dd7313afd68b584ae26fb6eb4a6",
+      "actual": "bddc5cf0a5e24dd7313afd68b584ae26fb6eb4a6",
+      "match": true
+    },
+    "WORK_ITEM.md": {
+      "expected": "53c5a02648325970dde711cdb1ab1e2727825679",
+      "actual": "53c5a02648325970dde711cdb1ab1e2727825679",
+      "match": true
+    },
+    "reports/M2/data_dictionary.md": {
+      "expected": "d2e96e223d52b9223000726eeda69e5cb4629f9d",
+      "actual": "d2e96e223d52b9223000726eeda69e5cb4629f9d",
+      "match": true
+    },
+    "reports/M2/dataset_profile.json": {
+      "expected": "9baf44d561dead585fbb8f583bb4503f2a6ed7aa",
+      "actual": "9baf44d561dead585fbb8f583bb4503f2a6ed7aa",
+      "match": true
+    },
+    "reports/M2/execution_evidence.json": {
+      "expected": "79a2ee053b117f025639da633d3cc6e52f4d0836",
+      "actual": "79a2ee053b117f025639da633d3cc6e52f4d0836",
+      "match": true
+    },
+    "reports/M2/local_trusted/data_contract.md": {
+      "expected": "2e0b79d669f5f7895de77ffa9766639d387162e5",
+      "actual": "2e0b79d669f5f7895de77ffa9766639d387162e5",
+      "match": true
+    },
+    "reports/M2/local_trusted/dataset_profile.json": {
+      "expected": "e20e6be94ef589f46f6450dc0a76d9339b942871",
+      "actual": "e20e6be94ef589f46f6450dc0a76d9339b942871",
+      "match": true
+    },
+    "reports/M2/local_trusted/execution_evidence.json": {
+      "expected": "4649259a443fd86fe1b7f14d9117a97b74f54d4a",
+      "actual": "4649259a443fd86fe1b7f14d9117a97b74f54d4a",
+      "match": true
+    },
+    "reports/M2/local_trusted/manifest.json": {
+      "expected": "28e8912d56128d01ea743dd2ba85bb90cc59681d",
+      "actual": "28e8912d56128d01ea743dd2ba85bb90cc59681d",
+      "match": true
+    },
+    "reports/M2/local_trusted/quality_and_verification.md": {
+      "expected": "f3f28415d61ca6edcbecf76b231341ab507aa00c",
+      "actual": "f3f28415d61ca6edcbecf76b231341ab507aa00c",
+      "match": true
+    },
+    "reports/M2/local_trusted/query_example.json": {
+      "expected": "7d12654b66f356c741b30261a50847a84c81b09e",
+      "actual": "7d12654b66f356c741b30261a50847a84c81b09e",
+      "match": true
+    },
+    "reports/M2/local_trusted/raw_index.json": {
+      "expected": "75112355c689593aa91a4481442f32f304fbd50e",
+      "actual": "75112355c689593aa91a4481442f32f304fbd50e",
+      "match": true
+    },
+    "reports/M2/local_trusted/train_u1_s02.csv": {
+      "expected": "8caf1b3f145ec8ecb15d16ebb9339f8e4f0831f0",
+      "actual": "8caf1b3f145ec8ecb15d16ebb9339f8e4f0831f0",
+      "match": true
+    },
+    "reports/M2/local_trusted/train_u1_s02.svg": {
+      "expected": "ea63a427827d8939de6e120cb21059ab16b73101",
+      "actual": "ea63a427827d8939de6e120cb21059ab16b73101",
+      "match": true
+    },
+    "reports/M2/local_trusted/train_u1_s09.csv": {
+      "expected": "f3c4b827ec8215d9c09d063a32c584391207df7a",
+      "actual": "f3c4b827ec8215d9c09d063a32c584391207df7a",
+      "match": true
+    },
+    "reports/M2/local_trusted/train_u1_s09.svg": {
+      "expected": "82ce0b01d1e65a535355851861ebff517a88e775",
+      "actual": "82ce0b01d1e65a535355851861ebff517a88e775",
+      "match": true
+    },
+    "reports/M2/local_trusted/train_u51_s02.csv": {
+      "expected": "b2a4d48637d02eb3dab1b7ecbf08ba9269f65abe",
+      "actual": "b2a4d48637d02eb3dab1b7ecbf08ba9269f65abe",
+      "match": true
+    },
+    "reports/M2/local_trusted/train_u51_s02.svg": {
+      "expected": "79f2319d43519a0991179e3038df7b68bc1a5a14",
+      "actual": "79f2319d43519a0991179e3038df7b68bc1a5a14",
+      "match": true
+    },
+    "reports/M2/local_trusted/train_u51_s09.csv": {
+      "expected": "bfaf6d5bfddee260cd15b5cc64fac4da2c4cdb1f",
+      "actual": "bfaf6d5bfddee260cd15b5cc64fac4da2c4cdb1f",
+      "match": true
+    },
+    "reports/M2/local_trusted/train_u51_s09.svg": {
+      "expected": "fb684ce8e6094fa98e7a12ed975861e9ca275b1e",
+      "actual": "fb684ce8e6094fa98e7a12ed975861e9ca275b1e",
+      "match": true
+    },
+    "reports/M2/local_trusted/trend_observations.json": {
+      "expected": "a8163d31a3d5c044830c8cbebe3d9acb22f7b675",
+      "actual": "a8163d31a3d5c044830c8cbebe3d9acb22f7b675",
+      "match": true
+    },
+    "reports/M2/local_trusted/validation.json": {
+      "expected": "9bca3df378b8a82efdd65c06391a05e50e98c0a8",
+      "actual": "9bca3df378b8a82efdd65c06391a05e50e98c0a8",
+      "match": true
+    },
+    "reports/M2/research_verification.md": {
+      "expected": "0817b87809932e9f347dc560e619cecb304d4295",
+      "actual": "0817b87809932e9f347dc560e619cecb304d4295",
+      "match": true
+    },
+    "reports/M2/run_local_revision.py": {
+      "expected": "2fb73a8f7725aa73418df6a716b6ce6593dcdb7e",
+      "actual": "2fb73a8f7725aa73418df6a716b6ce6593dcdb7e",
+      "match": true
+    },
+    "reports/M2/source_and_profile.md": {
+      "expected": "4a94b6761363141c5f139d925fce90cbaa321299",
+      "actual": "4a94b6761363141c5f139d925fce90cbaa321299",
+      "match": true
+    },
+    "reports/M2/verify_profile.py": {
+      "expected": "d35e70c9c8d785a9564546073bc8a7ac5fa1b2e3",
+      "actual": "d35e70c9c8d785a9564546073bc8a7ac5fa1b2e3",
+      "match": true
+    },
+    "scripts/m2_fd001_profile.py": {
+      "expected": "2cfd6b73945155934b87e34fb3fc1e93224796de",
+      "actual": "2cfd6b73945155934b87e34fb3fc1e93224796de",
+      "match": true
+    }
+  },
+  "input_sha256_before": {
+    "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+    "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+    "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+  },
+  "git_status_explicit": 128,
+  "reproduction": {
+    "dataset_profile.json": {
+      "sha256": "bdde3f24ea19c90e47028bb099c3859127e9ccaefde5e2e77b3183060280a7a7",
+      "byte_identical": true
+    },
+    "manifest.json": {
+      "sha256": "c8852bf9795fc9a59c6fb355bdba618d26a7d62d4cd0138cab239813746fdca3",
+      "byte_identical": true
+    },
+    "query_example.json": {
+      "sha256": "f45993f08055cf768e3720700b91d62fda8e65fa1f2a43c10de2c1653b4d3838",
+      "byte_identical": true
+    },
+    "raw_index.json": {
+      "sha256": "15516810e74166e6a978d06627d4732394eb7b92b6bb122ba6f72edc1cdc2d69",
+      "byte_identical": true
+    },
+    "train_u1_s02.csv": {
+      "sha256": "717e7ec399a78300ad33be66ff293ae8dbb0989e69ba7cd452e0b577de1449c1",
+      "byte_identical": true
+    },
+    "train_u1_s02.svg": {
+      "sha256": "cd874f320ba5878f877a2b338d52e3bc34980c15bfc48b840e23715b66a8352a",
+      "byte_identical": true
+    },
+    "train_u1_s09.csv": {
+      "sha256": "64acdf18f680423592ef2cf9f323b0687da88c630664fcd116ff5e3a4c6ad014",
+      "byte_identical": true
+    },
+    "train_u1_s09.svg": {
+      "sha256": "8f9d84fd177da5578be1569059a642633a7b228208ecff8d0c248c7ea0d050e1",
+      "byte_identical": true
+    },
+    "train_u51_s02.csv": {
+      "sha256": "b3a00bdbf4d81fed8d7f6a184842d2e3ad94e85879b0a91e8cbd28c30394aba6",
+      "byte_identical": true
+    },
+    "train_u51_s02.svg": {
+      "sha256": "787235aa8fd37c9b6283f8d18bbd45933206c892ee9dba23ccc282dd11462c49",
+      "byte_identical": true
+    },
+    "train_u51_s09.csv": {
+      "sha256": "2d79711a5bdd428c52c90e26c016f5af6e90b7274da307957db6af36abbb72e9",
+      "byte_identical": true
+    },
+    "train_u51_s09.svg": {
+      "sha256": "f45745aa3498d26077d61b3053b0563b2ae7df78b9c1659ce59ce9d7607b5678",
+      "byte_identical": true
+    },
+    "trend_observations.json": {
+      "sha256": "747cc1c0fe44b48797a25ee0d03815a6c822cdf668aeddb5c5331d5e87980401",
+      "byte_identical": true
+    },
+    "validation.json": {
+      "sha256": "d1da292b66222548d508937a72b14301aaa4ac865e82dad158db272eeeca12db",
+      "byte_identical": true
+    }
+  },
+  "input_sha256_after": {
+    "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+    "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+    "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+  },
+  "end": "2026-12-03T12:34:30.487597+08:00",
+  "worker_verification": "COMPLETED"
+}
+

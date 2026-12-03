@@ -1,0 +1,216 @@
+{
+  "work_item_id": "M2-RESEARCH-ACCEPTANCE-001",
+  "command_status": "COMMAND_DISPATCHED",
+  "cwd": "C:\\Users\\User\\Desktop\\20261123_AI\\20261123_AI",
+  "commands": [
+    {
+      "command": "git rev-parse --is-inside-work-tree",
+      "start": "2026-12-03T13:21:38.106985+08:00",
+      "end": "2026-12-03T13:21:38.136973+08:00",
+      "exit_code": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "command": "git rev-parse --show-toplevel",
+      "start": "2026-12-03T13:21:38.136991+08:00",
+      "end": "2026-12-03T13:21:38.166031+08:00",
+      "exit_code": 0,
+      "stdout": "C:/Users/User/Desktop/20261123_AI/20261123_AI\n",
+      "stderr": ""
+    },
+    {
+      "command": "git rev-parse HEAD",
+      "start": "2026-12-03T13:21:38.166046+08:00",
+      "end": "2026-12-03T13:21:38.195098+08:00",
+      "exit_code": 0,
+      "stdout": "0628c49e8389a60e83891fdf2b134e89e14ae01e\n",
+      "stderr": ""
+    },
+    {
+      "command": "git branch --show-current",
+      "start": "2026-12-03T13:21:38.195112+08:00",
+      "end": "2026-12-03T13:21:38.227753+08:00",
+      "exit_code": 0,
+      "stdout": "main\n",
+      "stderr": ""
+    },
+    {
+      "command": "git remote get-url origin",
+      "start": "2026-12-03T13:21:38.227767+08:00",
+      "end": "2026-12-03T13:21:38.259000+08:00",
+      "exit_code": 0,
+      "stdout": "https://github.com/minhanho0419-sudo/ntust-nasa-ai-lab.git\n",
+      "stderr": ""
+    },
+    {
+      "command": "git status --short --branch",
+      "start": "2026-12-03T13:21:38.259014+08:00",
+      "end": "2026-12-03T13:21:38.293737+08:00",
+      "exit_code": 0,
+      "stdout": "## main...origin/main\n?? .DS_Store\n?? \"NTUST_AI_Agent_\\350\\252\\262\\345\\240\\202\\347\\260\\241\\345\\240\\261_v3.3.pptx\"\n?? data/\n?? reports/M2/git_delivery.local.log\n?? reports/M2/local_trusted_git_delivery.local.log\n?? reports/M2/nasa-reference.zip\n?? \"~$NTUST_AI_Agent_\\350\\252\\262\\345\\240\\202\\347\\260\\241\\345\\240\\261_v3.3.pptx\"\n",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --cached --name-status",
+      "start": "2026-12-03T13:21:38.293754+08:00",
+      "end": "2026-12-03T13:21:38.330514+08:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "git ls-remote origin refs/heads/main",
+      "start": "2026-12-03T13:21:38.330530+08:00",
+      "end": "2026-12-03T13:21:38.908080+08:00",
+      "exit_code": 0,
+      "stdout": "0628c49e8389a60e83891fdf2b134e89e14ae01e\trefs/heads/main\n",
+      "stderr": ""
+    },
+    {
+      "command": "git rev-parse 0628c49e8389a60e83891fdf2b134e89e14ae01e:AGENTS.md",
+      "start": "2026-12-03T13:21:38.908102+08:00",
+      "end": "2026-12-03T13:21:38.943200+08:00",
+      "exit_code": 0,
+      "stdout": "dcba9f2e66cf648d2924718f1f2e245ade337dc1\n",
+      "stderr": ""
+    },
+    {
+      "command": "git show 0628c49e8389a60e83891fdf2b134e89e14ae01e:AGENTS.md",
+      "start": "2026-12-03T13:21:38.943215+08:00",
+      "end": "2026-12-03T13:21:38.980291+08:00",
+      "exit_code": 0,
+      "stdout": "# 專案治理\n\nNTUST_SYNTHETIC_AGENT_LAB 的最終交付是本地 NASA C-MAPSS FD001 健康分析網站。使用者可選 Engine Unit、Cycle、Sensor，查看原始資料來源、數值與趨勢，並產生可追溯的 Evidence Prompt。M1 先用本地 `synthetic_sensor.csv` 練習派工，預期六筆資料（表頭另計），實際內容與筆數須執行確認。\n\n## 權責與回報\n\n- 學生擁有最終決策與授權權限。\n- MAIN Brain 負責 Roadmap、跨 Brain 協調與最終驗收。MAIN Own Worker 執行 MAIN 工單授權的治理與整合。\n- Research Brain 負責資料來源、Dataset Profile、分析定義及驗收 Research Own Worker 成果。\n- Engineering Brain 負責資料查詢程式、網站及驗收 Engineering Own Worker 成果。\n- 各 Brain 的本地 Own Worker 可使用 Codex 或 Claude。Worker 先回報所屬 Brain，由該 Brain 驗收後回報 MAIN。MAIN 透過 Research Brain 與 Engineering Brain 協調各自工作。\n\n## 工單與證據\n\n每張工單必須明列 INPUT、EXPECTED_OUTPUT、可寫範圍、唯讀範圍、驗收、STOP_IF、RETURN_TO。原始資料與未授權檔案唯讀。資料衍生處理須保留來源定位及可重現的轉換紀錄。檔案讀取、執行、推送及完成聲明都須有實際證據。遇到無法恢復的阻塞、必要操作超出授權或可能公開未授權內容時，依 STOP_IF 停止並附證據回報。\n\n## Git 治理\n\n1. 每次派工前，Brain 必須實際讀取 GitHub `main` 最新的 `AGENTS.md`，並要求 Own Worker 遵守。\n2. 首次建立若遠端或該檔案尚不存在，須用實際查詢證據記錄 BOOTSTRAP，依學生已批准的 WO-M0-001 建立。認證、權限及連線失敗須與不存在區分。\n3. 專案採單一 `main` 分支、循序開發。Worker 完成後必須 Commit 並 Push 到 GitHub `main`。推送前須檢查將公開的完整歷史及授權範圍。\n4. Brain 必須從 GitHub 實際讀取並審查結果，確認符合工單才能回報 PASS。Brain 須記錄所讀取的完整 Commit ID，並以該版本核對 `AGENTS.md`、`ROADMAP.md`、`WORK_ITEM.md`、`DECISIONS.md` 的完整內容。\n5. 前一項工作取得 Brain 驗收及 MAIN 授權後，下一個 Worker 才可開始。\n6. GitHub 無法存取或無法完成驗證時，回報 BLOCKED 並附實際證據。Worker 完成推送與核對後回報 READY_FOR_BRAIN_REVIEW，由 STUDENT-MAIN Brain 獨立完成 M0 驗收。\n7. WO-M0-001 執行至 M0 交付為止。\n",
+      "stderr": ""
+    },
+    {
+      "command": "git status --porcelain=v1 -- WORK_ITEM.md ROADMAP.md DECISIONS.md",
+      "start": "2026-12-03T13:21:38.980309+08:00",
+      "end": "2026-12-03T13:21:39.016754+08:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "git -c core.whitespace=cr-at-eol,-blank-at-eof diff --cached --check",
+      "start": "2026-12-03T13:22:12.453856+08:00",
+      "end": "2026-12-03T13:22:12.490571+08:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --cached --name-status",
+      "start": "2026-12-03T13:22:12.490589+08:00",
+      "end": "2026-12-03T13:22:12.530892+08:00",
+      "exit_code": 0,
+      "stdout": "M\tDECISIONS.md\nM\tROADMAP.md\nM\tWORK_ITEM.md\nA\treports/M2/local_trusted/acceptance_evidence/archive_local_diagnostics.json\nA\treports/M2/local_trusted/acceptance_evidence/archive_resume_execution.json\nA\treports/M2/local_trusted/acceptance_evidence/local_reproduction.json\nA\treports/M2/local_trusted/acceptance_evidence/reproduce_acceptance.py\nA\treports/M2/local_trusted/acceptance_evidence/save_errors.json\nA\treports/M2/local_trusted/research_acceptance.md\nA\treports/M2/local_trusted/research_return.md\n",
+      "stderr": ""
+    }
+  ],
+  "source_files": {
+    "research_acceptance.md": {
+      "source": "C:\\Users\\User\\AppData\\Local\\Temp\\ntust_m2_acceptance_delivery\\research_acceptance.md",
+      "sha256": "ba7c56e7b4023ffe6ca62216617fbc79253f47b53544636f3c682a475abf9fea",
+      "expected_sha256": "ba7c56e7b4023ffe6ca62216617fbc79253f47b53544636f3c682a475abf9fea",
+      "bytes": 7604,
+      "destination": "reports/M2/local_trusted/research_acceptance.md",
+      "existed_before": false,
+      "initial_archive_sha256": "ba7c56e7b4023ffe6ca62216617fbc79253f47b53544636f3c682a475abf9fea",
+      "final_sha256": "2276aaa7d70bef09262ce574720413e4b24d190b8dde35bec5efa225330aee6d",
+      "original_prefix_exact": true,
+      "worker_appendix_bytes": 570
+    },
+    "research_return.md": {
+      "source": "C:\\Users\\User\\AppData\\Local\\Temp\\ntust_m2_acceptance_delivery\\research_return.md",
+      "sha256": "61e84a42a23f0f6bba36b4725bfb09fab772a165a6042e99d148a2bf1638ba80",
+      "expected_sha256": "61e84a42a23f0f6bba36b4725bfb09fab772a165a6042e99d148a2bf1638ba80",
+      "bytes": 3931,
+      "destination": "reports/M2/local_trusted/research_return.md",
+      "existed_before": false,
+      "initial_archive_sha256": "61e84a42a23f0f6bba36b4725bfb09fab772a165a6042e99d148a2bf1638ba80",
+      "final_sha256": "6d818913fa8fe87227747873e4106960844fe72e2e85e8816ad9720482bdd356",
+      "original_prefix_exact": true,
+      "worker_appendix_bytes": 570
+    },
+    "acceptance_evidence/local_reproduction.json": {
+      "source": "C:\\Users\\User\\AppData\\Local\\Temp\\ntust_m2_acceptance_delivery\\acceptance_evidence\\local_reproduction.json",
+      "sha256": "6da3061a5ccd2e80410149206dcb5a5cbbb6995a9a08cbc515484ff3b867dc1b",
+      "expected_sha256": null,
+      "bytes": 12696,
+      "destination": "reports/M2/local_trusted/acceptance_evidence/local_reproduction.json",
+      "existed_before": false,
+      "initial_archive_sha256": "6da3061a5ccd2e80410149206dcb5a5cbbb6995a9a08cbc515484ff3b867dc1b",
+      "final_sha256": "6da3061a5ccd2e80410149206dcb5a5cbbb6995a9a08cbc515484ff3b867dc1b",
+      "original_prefix_exact": true,
+      "worker_appendix_bytes": 0
+    },
+    "acceptance_evidence/reproduce_acceptance.py": {
+      "source": "C:\\Users\\User\\AppData\\Local\\Temp\\ntust_m2_acceptance_delivery\\acceptance_evidence\\reproduce_acceptance.py",
+      "sha256": "5a9ec2b0516e4111804c95fb3d55a7e35c2c76865025c181d395c4e1cdf15031",
+      "expected_sha256": null,
+      "bytes": 4904,
+      "destination": "reports/M2/local_trusted/acceptance_evidence/reproduce_acceptance.py",
+      "existed_before": false,
+      "initial_archive_sha256": "5a9ec2b0516e4111804c95fb3d55a7e35c2c76865025c181d395c4e1cdf15031",
+      "final_sha256": "5a9ec2b0516e4111804c95fb3d55a7e35c2c76865025c181d395c4e1cdf15031",
+      "original_prefix_exact": true,
+      "worker_appendix_bytes": 0
+    },
+    "acceptance_evidence/save_errors.json": {
+      "source": "C:\\Users\\User\\AppData\\Local\\Temp\\ntust_m2_acceptance_delivery\\acceptance_evidence\\save_errors.json",
+      "sha256": "d997fe4197591aeee316acf120cc1fd05ddd86014bc2254fb6b4baa13f2cf12c",
+      "expected_sha256": null,
+      "bytes": 2353,
+      "destination": "reports/M2/local_trusted/acceptance_evidence/save_errors.json",
+      "existed_before": false,
+      "initial_archive_sha256": "d997fe4197591aeee316acf120cc1fd05ddd86014bc2254fb6b4baa13f2cf12c",
+      "final_sha256": "d997fe4197591aeee316acf120cc1fd05ddd86014bc2254fb6b4baa13f2cf12c",
+      "original_prefix_exact": true,
+      "worker_appendix_bytes": 0
+    },
+    "acceptance_evidence/archive_local_diagnostics.json": {
+      "source": "C:\\Users\\User\\AppData\\Local\\Temp\\ntust_m2_acceptance_delivery\\acceptance_evidence\\archive_local_diagnostics.json",
+      "sha256": "7134cf914e17cf36a94681d4e48e5750d56e56680360c4352911d23a7974b8dc",
+      "expected_sha256": null,
+      "bytes": 4269,
+      "destination": "reports/M2/local_trusted/acceptance_evidence/archive_local_diagnostics.json",
+      "existed_before": false,
+      "initial_archive_sha256": "7134cf914e17cf36a94681d4e48e5750d56e56680360c4352911d23a7974b8dc",
+      "final_sha256": "7134cf914e17cf36a94681d4e48e5750d56e56680360c4352911d23a7974b8dc",
+      "original_prefix_exact": true,
+      "worker_appendix_bytes": 0
+    }
+  },
+  "reviewed_commit_id": "0628c49e8389a60e83891fdf2b134e89e14ae01e",
+  "governance_commit_id": "0628c49e8389a60e83891fdf2b134e89e14ae01e",
+  "agents_blob": "dcba9f2e66cf648d2924718f1f2e245ade337dc1",
+  "completed_at": "2026-12-03T13:21:39.072545+08:00",
+  "substantive_review": "PASS",
+  "main_final_acceptance": "PENDING",
+  "research_remote_readback": "PENDING",
+  "archive_status": "SAVED_LOCALLY_AWAITING_PUSH",
+  "initial_staged_whitespace_check": {
+    "command": "git diff --cached --check",
+    "exit_code": 2,
+    "finding": "CRLF and trailing blank lines in archived source bytes; preserved per work order."
+  },
+  "staged_review": {
+    "command": "git --no-pager diff --cached --no-ext-diff --full-index",
+    "exit_code": 0,
+    "paths": [
+      "DECISIONS.md",
+      "ROADMAP.md",
+      "WORK_ITEM.md",
+      "reports/M2/local_trusted/acceptance_evidence/archive_local_diagnostics.json",
+      "reports/M2/local_trusted/acceptance_evidence/archive_resume_execution.json",
+      "reports/M2/local_trusted/acceptance_evidence/local_reproduction.json",
+      "reports/M2/local_trusted/acceptance_evidence/reproduce_acceptance.py",
+      "reports/M2/local_trusted/acceptance_evidence/save_errors.json",
+      "reports/M2/local_trusted/research_acceptance.md",
+      "reports/M2/local_trusted/research_return.md"
+    ],
+    "scope": "authorized paths only",
+    "full_diff_bytes_before_evidence_update": 55309
+  }
+}

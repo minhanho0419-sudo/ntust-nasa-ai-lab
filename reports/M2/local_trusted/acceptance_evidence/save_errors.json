@@ -1,0 +1,54 @@
+{
+  "work_item": "M2-RESEARCH-ACCEPTANCE-001",
+  "operation": "save acceptance evidence to GitHub main",
+  "attempts": [
+    {
+      "tool": "github.create_tree",
+      "path": "reports/M2/local_trusted/acceptance_evidence/local_reproduction.json",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/git/trees#create-a-tree\",\"status\":\"403\"}"
+          }
+        ],
+        "structuredContent": {
+          "error": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/git/trees#create-a-tree\",\"status\":\"403\"}",
+          "error_code": "FORBIDDEN",
+          "error_data": {
+            "message": "Resource not accessible by integration",
+            "documentation_url": "https://docs.github.com/rest/git/trees#create-a-tree",
+            "status": "403"
+          }
+        },
+        "isError": true
+      }
+    },
+    {
+      "tool": "github.create_file",
+      "path": "reports/M2/local_trusted/acceptance_evidence/local_reproduction.json",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"403\"}"
+          }
+        ],
+        "structuredContent": {
+          "error": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"403\"}",
+          "error_code": "FORBIDDEN",
+          "error_data": {
+            "message": "Resource not accessible by integration",
+            "documentation_url": "https://docs.github.com/rest/repos/contents#create-or-update-file-contents",
+            "status": "403"
+          }
+        },
+        "isError": true
+      }
+    }
+  ],
+  "status": "BLOCKED",
+  "minimum_condition": "GitHub integration write access to the target repository or an authorized local worker with write and push access",
+  "reviewed_commit": "0628c49e8389a60e83891fdf2b134e89e14ae01e"
+}
+
